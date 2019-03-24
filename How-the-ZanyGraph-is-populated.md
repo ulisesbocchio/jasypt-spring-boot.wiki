@@ -8,4 +8,4 @@ The **EmaAnalyzer** will simulate a given symbol with the **EmaTradingModel **us
 
 The **simulate** method will inject properties for each type of line into the **candlestick** container (which, recall is just a JSON object of **candlesticksarray**). For each EMA line in lineInfoArray, a JSON object will exist of type "EMA" and it will contain these properties [name, type, emaDays, lineDash, color]
 
-The list of lines is populated by the simulationBean, which is our managed bean.
+The list of lines is populated by the **simulationBean**, which is our managed bean.
