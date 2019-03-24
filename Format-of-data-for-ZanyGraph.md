@@ -5,12 +5,12 @@ Line types are defined by an array of lines (if any).  This will tell the render
 ``` 
 {
 	"company": { 
-	 	"symbol:"TNDM", 
-	 	"name":"Tandem", 
-	 	"marketCategory":"cat", 
-	 	"testIssue":0, 
-	 	"goodStatus":1, 
-	 	"roundLot":100
+		 	"symbol:"TNDM", 
+		 	"name":"Tandem", 
+		 	"marketCategory":"cat", 
+		 	"testIssue":0, 
+		 	"goodStatus":1, 
+		 	"roundLot":100
 		},
 	"lines" : [
 		{
@@ -22,21 +22,19 @@ Line types are defined by an array of lines (if any).  This will tell the render
 		}
 	],
 	"candlesticksArray": [
-			{
-				"close": 50.89,
-				"date": date,
-				"high": 51.88,
-				"low": 50.11,
-				"open": 51.79,
-				"EMA10" : 51.22,
-				"accountSnapshot": {
-									
-				},
-				"action": "buy",
-				"reason": "blah blah reason for buying."
-			},...
+		{
+			"close": 50.89,
+			"date": date,
+			"high": 51.88,
+			"low": 50.11,
+			"open": 51.79,
+			"EMA10" : 51.22,
+			"accountSnapshot": {
+								
+			},
+			"action": "buy",
+			"reason": "blah blah reason for buying."
+		},...
 	 ]
 }
-
-
 ```
