@@ -12,7 +12,7 @@ Line types are defined by an array of lines (if any).  This will tell the render
 		 	"goodStatus":1, 
 		 	"roundLot":100
 		},
-	"lines" : [
+	"lineInfoArray" : [
 		{
 			"name" : "EMA10",
 			"type" : "EMA",
