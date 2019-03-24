@@ -15,8 +15,8 @@ Line types are defined by an array of lines (if any).  This will tell the render
 	"lines" : [
 		{
 			"name" : "EMA10",
-            "type" : "EMA",
-            "emaDays" : 10,
+			"type" : "EMA",
+			"emaDays" : 10,
 			"lineDash" : [5,15],
 			"color" : "blue"
 		}
@@ -37,5 +37,6 @@ Line types are defined by an array of lines (if any).  This will tell the render
 			},...
 	 ]
 }
+
 
 ```
