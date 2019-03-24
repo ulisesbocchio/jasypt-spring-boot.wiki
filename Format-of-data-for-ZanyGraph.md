@@ -13,9 +13,10 @@ Line types are defined by an array of lines (if any).  This will tell the render
 	 	"roundLot":100
 		},
 	"lines" : [
-		"EMA10" : {
-                        "type" : "EMA",
-                        "emaDays" : 10,
+		{
+			"name" : "EMA10",
+            "type" : "EMA",
+            "emaDays" : 10,
 			"lineDash" : [5,15],
 			"color" : "blue"
 		}
@@ -36,4 +37,5 @@ Line types are defined by an array of lines (if any).  This will tell the render
 			},...
 	 ]
 }
+
 ```
