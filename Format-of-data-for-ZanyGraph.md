@@ -2,7 +2,7 @@ Line types are defined by an array of lines (if any).  This will tell the render
 
 Line types are defined by an array of lines (if any).  This will tell the rendering engine to look for a property called "EMA10" under candlesticks and connect their dots on the graph.
 
-{
+```{
 	"company": { 
 	 	"symbol:"TNDM", 
 	 	"name":"Tandem", 
@@ -34,4 +34,4 @@ Line types are defined by an array of lines (if any).  This will tell the render
 				"reason": "blah blah reason for buying."
 			},...
 	 ]
-}
+}```
